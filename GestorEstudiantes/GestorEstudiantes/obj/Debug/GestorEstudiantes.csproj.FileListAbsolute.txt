@@ -1,0 +1,14 @@
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\bin\Debug\GestorEstudiantes.exe.config
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\bin\Debug\GestorEstudiantes.exe
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\bin\Debug\GestorEstudiantes.pdb
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\bin\Debug\DataSerializers.dll
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\bin\Debug\DataSerializers.pdb
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\obj\Debug\GestorEstudiantes.csproj.AssemblyReference.cache
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\obj\Debug\GestorEstudiantes.Properties.Resources.resources
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\obj\Debug\GestorEstudiantes.csproj.GenerateResource.cache
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\obj\Debug\GestorEstudiantes.csproj.CoreCompileInputs.cache
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\obj\Debug\GestorEs.21795640.Up2Date
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\obj\Debug\GestorEstudiantes.exe
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\obj\Debug\GestorEstudiantes.pdb
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\obj\Debug\GestorEstudiantes.exe.config
+C:\Users\Ing wilson\source\repos\GestorEstudiantes\GestorEstudiantes\obj\Debug\GestorEstudiantes.Form1.resources

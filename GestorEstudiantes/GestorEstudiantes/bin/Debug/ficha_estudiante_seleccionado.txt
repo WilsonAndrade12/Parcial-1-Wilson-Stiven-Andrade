@@ -1,0 +1,9 @@
+Ficha del Estudiante
+
+Nombre: Carlos Sanchez
+Edad: 19
+Nota 1: 3
+Nota 2: 3
+Nota 3: 3
+Género: Femenino
+Actividades: Deportes
